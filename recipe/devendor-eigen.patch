@@ -1,7 +1,7 @@
 diff --git a/setup.py b/setup.py
 --- a/setup.py
 +++ b/setup.py
-@@ -98,27 +98,18 @@
+@@ -98,28 +98,18 @@
          numpy_include = np.get_numpy_include()
  
      WIN = sys.platform.startswith("win32")
@@ -28,6 +28,7 @@ diff --git a/setup.py b/setup.py
 -            extra_compile_args = ['-O2', '-Ofast'],
 -            define_macros = [('VERSION_INFO', VERSION)],
 -            )
+-
 -
 +    kwargs = {
 +        "sources": sources,

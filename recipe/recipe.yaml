@@ -17,7 +17,7 @@ source:
 build:
   number: 0
   # VectorBT has no osx-arm64 builds for Python <3.12.
-  skip: win or match(python, "<3.10") or (osx and arm64 and match(python, "<3.12"))
+  skip: win or match(python, "<3.11") or (osx and arm64 and match(python, "<3.12"))
   script:
     - ${{ PYTHON }} -m pip install . --no-deps --no-build-isolation -vv
 
@@ -37,7 +37,7 @@ requirements:
     - pip
     - numpy >=1.26.4
     - pybind11 >=3.1.0
-    - scipy >=1.13.1
+    - scipy >=1.16.1
     - setuptools >=84.0.0
     - wheel
     - eigen
