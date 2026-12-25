@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: Riskfolio-Lib
-  version: "8.0.0"
+  version: "8.0.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') | lower }}-${{ version }}.tar.gz
-  sha256: 2b3141e9cecdf00e540c850396f0233bc650e4ab532a7432770e02e78c24bc40
+  sha256: 5989f7bbf75d9fb759d56818f81b6431679c6f78fce667e423458da6588a5fc6
   patches:
     - devendor-eigen.patch
 
